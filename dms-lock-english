@@ -1,0 +1,14 @@
+#!/bin/sh
+
+layout="$(mmsg get keyboardlayout)"
+
+case "$layout" in
+    *"English (US)"*)
+        ;;
+    *)
+        mmsg dispatch switch_keyboard_layout
+        sleep 0.15
+        ;;
+esac
+
+dms ipc call lock lock
