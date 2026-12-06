@@ -1,0 +1,38 @@
+# Configuration backups
+*.backup*
+*.pre-*
+*.before-*
+*.bak
+*.old
+
+# Temporary files
+*.tmp
+*.swp
+*~
+*.log
+*.pid
+
+# Python cache
+__pycache__/
+*.pyc
+
+# DMS generated themes and state
+kitty/dank-theme.conf
+kitty/dank-tabs.conf
+dms/.firstlaunch
+dms/.changelog-*
+dms/firefox.css
+dms/zen.css
+
+# External plugins
+dms/plugins/
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# OS metadata
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+# Plugin | Repository | Commit
+
+KeybindingCheatSheet | https://github.com/stvnwrgs/dms-keybindings-cheat-sheet.git | 65ce39ae417e3a08374d028b08fc18bdcb0ba046
