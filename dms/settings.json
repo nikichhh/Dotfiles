@@ -47,7 +47,7 @@
       "barLengthPadding": 0,
       "barLengthMode": "full",
       "barLengthPercent": 80,
-      "bottomGap": 10,
+      "bottomGap": 0,
       "attachToScreenEdge": false,
       "followInterfaceStyle": false,
       "transparency": 0.75,
@@ -535,7 +535,9 @@
         ],
         "viewMode": "detailed",
         "showHourlyForecast": true,
-        "showPressure": true
+        "showPressure": true,
+        "hourlyCount": 12,
+        "forecastDays": 5
       }
     },
     {
@@ -559,8 +561,8 @@
         "showNetworkGraph": true,
         "showDisk": true,
         "showTopProcesses": true,
-        "topProcessCount": 3,
-        "topProcessSortBy": "cpu",
+        "topProcessCount": 5,
+        "topProcessSortBy": "memory",
         "layoutMode": "auto",
         "graphInterval": 60,
         "displayPreferences": [
@@ -623,5 +625,21 @@
     "mango": {
       "cursorHideTimeout": 0
     }
+  },
+  "touchpadNaturalScroll": true,
+  "mouseNaturalScroll": false,
+  "mouseMiddleEmulation": false,
+  "displayProfileAutoSelect": false,
+  "powerMenuActions": [
+    "reboot",
+    "logout",
+    "poweroff",
+    "lock",
+    "suspend",
+    "restart",
+    "hibernate"
+  ],
+  "spotlightSectionViewModes": {
+    "apps": "list"
   }
 }
