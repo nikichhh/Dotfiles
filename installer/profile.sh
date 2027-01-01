@@ -1,4 +1,3 @@
-
 #!/usr/bin/env bash
 
 # Perform basic validation of a profile file.

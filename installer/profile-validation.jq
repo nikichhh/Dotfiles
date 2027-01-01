@@ -1,4 +1,3 @@
-
 # Require a condition to be true.
 def require($condition; $message):
     if $condition then .
@@ -29,7 +28,7 @@ def exact_keys($expected):
 # Validate an application or package identifier.
 def valid_identifier:
     if type == "string" then
-        test("^[A-Za-z0-9][A-Za-z0-9._+@-]*$")
+        test("\\A[A-Za-z0-9][A-Za-z0-9._+@-]*\\z")
     else
         false
     end;

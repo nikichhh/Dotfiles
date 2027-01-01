@@ -1,4 +1,3 @@
-
 #!/usr/bin/env bash
 
 set -euo pipefail
@@ -212,6 +211,21 @@ elif [[ ! -e "$INVALID_EXPORT" ]]; then
 else
     fail "Invalid profile export: Unexpected file created"
 fi
+
+# Reject application identifiers containing newlines.
+cat > "$TEMP_DIR/identifier.json" <<'EOF'
+{
+  "profileVersion": 1,
+  "name": "test",
+  "applications": {
+    "browser": "firefox\n"
+  }
+}
+EOF
+
+assert_invalid "Invalid application identifier" \
+    "$TEMP_DIR/identifier.json" \
+    "Invalid application selection"
 
 # Final summary.
 printf '\nPassed: %d\nFailed: %d\n' "$PASSED" "$FAILED"

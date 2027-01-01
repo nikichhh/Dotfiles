@@ -38,6 +38,8 @@ bash installer/profile.sh /path/to/profile.json
 
 ## Profile Inheritance
 
+Every profile must specify its `profileVersion` and `name`.
+
 All profiles inherit the shared settings from
 `profiles/default.json`.
 
