@@ -1,0 +1,27 @@
+
+{
+  "profileVersion": 1,
+  "name": "nikichhh",
+  "description": "Nikichhh's personal desktop preferences",
+
+  "applications": {
+    "shell": "fish"
+  },
+
+  "keyboard": {
+    "mode": "custom",
+    "layouts": ["us", "bg"],
+    "variants": ["", "phonetic"],
+    "toggle": "alt_shift"
+  },
+
+  "features": {
+    "silentSDDM": true
+  },
+
+  "scratchpads": {
+    "spotify": true,
+    "discord": true,
+    "todoist": true
+  }
+}
