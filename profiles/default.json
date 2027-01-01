@@ -1,0 +1,46 @@
+
+{
+  "profileVersion": 1,
+  "name": "default",
+  "description": "Recommended portable MangoWC and DMS desktop configuration",
+
+  "applications": {
+    "browser": "firefox",
+    "terminal": "kitty",
+    "fileManager": "thunar",
+    "editor": "vscodium",
+    "shell": "keep-existing"
+  },
+
+  "keyboard": {
+    "mode": "keep-existing"
+  },
+
+  "appearance": {
+    "cursorTheme": "Bibata-Modern-Ice",
+    "cursorSize": 24,
+    "dynamicTheming": true
+  },
+
+  "features": {
+    "screenRecording": true,
+    "clipboardHistory": true,
+    "desktopWidgets": true,
+    "silentSDDM": false,
+    "gaming": false,
+    "development": false
+  },
+
+  "plugins": {
+    "cavaVisualizer": true,
+    "desktopWeather": true,
+    "mediaPlayer": true,
+    "keybindingCheatSheet": true
+  },
+
+  "scratchpads": {
+    "spotify": false,
+    "discord": false,
+    "todoist": false
+  }
+}

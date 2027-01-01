@@ -398,6 +398,17 @@ Hardware-specific settings, monitor names, keyboard layouts and package availabi
 
 The desktop configuration has been tested in daily use. The installation script has not yet been tested on a clean installation.
 
+## Installation Profiles
+
+The project includes a reusable profile system for managing
+desktop preferences.
+
+Profile integration with the main installer is currently
+in development.
+
+See the [profile documentation](docs/profiles.md) for
+usage, customization and testing instructions.
+
 ## Credits
 
 Thanks to the developers and contributors behind the projects that make this setup possible:
