@@ -272,11 +272,15 @@ The workspace grouping functionality is implemented through a custom Python scri
 
 Press the recording shortcut again to stop and save the current recording.
 
-Recordings are saved in:
+Recordings are saved in the `Recordings/` subdirectory of
+the user's configured XDG Videos directory.
 
-```text
-~/Videos/Recordings/
-```
+The default fallback location is `~/Videos/Recordings/`.
+
+The active monitor is detected automatically.
+
+See the [screen recording documentation](docs/recording.md)
+for dependencies, recording modes and troubleshooting.
 
 ### Media Controls
 
